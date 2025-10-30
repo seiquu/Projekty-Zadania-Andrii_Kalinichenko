@@ -1,0 +1,14 @@
+D:\Projekty\Projekty-Zadania-Andrii_Kalinichenko\zadanie2\bin\Debug\net9.0\Zadanie2.exe
+D:\Projekty\Projekty-Zadania-Andrii_Kalinichenko\zadanie2\bin\Debug\net9.0\Zadanie2.deps.json
+D:\Projekty\Projekty-Zadania-Andrii_Kalinichenko\zadanie2\bin\Debug\net9.0\Zadanie2.runtimeconfig.json
+D:\Projekty\Projekty-Zadania-Andrii_Kalinichenko\zadanie2\bin\Debug\net9.0\Zadanie2.dll
+D:\Projekty\Projekty-Zadania-Andrii_Kalinichenko\zadanie2\bin\Debug\net9.0\Zadanie2.pdb
+D:\Projekty\Projekty-Zadania-Andrii_Kalinichenko\zadanie2\obj\Debug\net9.0\Zadanie2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projekty\Projekty-Zadania-Andrii_Kalinichenko\zadanie2\obj\Debug\net9.0\Zadanie2.AssemblyInfoInputs.cache
+D:\Projekty\Projekty-Zadania-Andrii_Kalinichenko\zadanie2\obj\Debug\net9.0\Zadanie2.AssemblyInfo.cs
+D:\Projekty\Projekty-Zadania-Andrii_Kalinichenko\zadanie2\obj\Debug\net9.0\Zadanie2.csproj.CoreCompileInputs.cache
+D:\Projekty\Projekty-Zadania-Andrii_Kalinichenko\zadanie2\obj\Debug\net9.0\Zadanie2.dll
+D:\Projekty\Projekty-Zadania-Andrii_Kalinichenko\zadanie2\obj\Debug\net9.0\refint\Zadanie2.dll
+D:\Projekty\Projekty-Zadania-Andrii_Kalinichenko\zadanie2\obj\Debug\net9.0\Zadanie2.pdb
+D:\Projekty\Projekty-Zadania-Andrii_Kalinichenko\zadanie2\obj\Debug\net9.0\Zadanie2.genruntimeconfig.cache
+D:\Projekty\Projekty-Zadania-Andrii_Kalinichenko\zadanie2\obj\Debug\net9.0\ref\Zadanie2.dll
